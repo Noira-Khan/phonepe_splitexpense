@@ -1,0 +1,132 @@
+{
+  "type": "object",
+  "required": [
+    "results"
+  ],
+  "properties": {
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source_type",
+          "group_type",
+          "journey_stage",
+          "settle_channel",
+          "role",
+          "barriers",
+          "trust_signal",
+          "speed_signal",
+          "off_app_talk",
+          "is_complaint",
+          "unmet_need",
+          "evidence",
+          "low_confidence"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source_type": {
+            "enum": [
+              "play_review",
+              "reddit",
+              "youtube_comment",
+              "blog"
+            ]
+          },
+          "group_type": {
+            "enum": [
+              "trip",
+              "flatmates",
+              "couple",
+              "colleagues",
+              "family",
+              "friends_other",
+              "unclear"
+            ]
+          },
+          "journey_stage": {
+            "enum": [
+              "why_add",
+              "between_add_and_settle",
+              "settling",
+              "after_settling",
+              "none"
+            ]
+          },
+          "settle_channel": {
+            "enum": [
+              "in_app",
+              "direct_upi",
+              "cash",
+              "not_settled",
+              "unclear"
+            ]
+          },
+          "role": {
+            "enum": [
+              "payer",
+              "owes",
+              "both",
+              "observer",
+              "unclear"
+            ]
+          },
+          "barriers": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "social_awkwardness",
+                "doubt_balance_accuracy",
+                "waiting_for_lump_sum",
+                "forgot",
+                "small_amount",
+                "large_amount",
+                "split_disagreement",
+                "no_one_leads",
+                "tool_friction",
+                "paid_outside_not_recorded",
+                "member_not_on_app",
+                "request_not_noticed",
+                "other"
+              ]
+            }
+          },
+          "trust_signal": {
+            "enum": [
+              "checks_balance",
+              "doubts_balance",
+              "trusts_balance",
+              "none"
+            ]
+          },
+          "speed_signal": {
+            "enum": [
+              "within_7_days",
+              "slower",
+              "unknown"
+            ]
+          },
+          "off_app_talk": {
+            "type": "boolean"
+          },
+          "is_complaint": {
+            "type": "boolean"
+          },
+          "unmet_need": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "low_confidence": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

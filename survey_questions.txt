@@ -1,0 +1,20 @@
+Title: How groups settle shared expenses (6 minutes)
+Intro: This is a student project. We do not ask for names, UPI IDs, phone numbers or screenshots. Please do not mention names of people in your group.
+
+Q1. In the last 3 months, did you share an expense with a group? (Yes / No) -> if No, end the form.
+Q2. Think of the most recent one. What kind of group was it? (Trip / Flatmates / Couple / Colleagues / Family / Friends)
+Q3a. How many people? (2 / 3-4 / 5-8 / 9 or more)
+Q3b. Roughly how much in total? (under 2,000 / 2,000-10,000 / 10,000-50,000 / over 50,000 rupees)
+Q4. Who paid? (I paid all / I paid part / Someone else paid)
+Q5. Where was it recorded? (PhonePe Split Expense / Another app / Notes or chat / Not recorded)
+Q6. Where does it stand today? (Fully settled / Partly settled / Not settled)
+Q7. If settled, how long did it take? (Same day / Within 7 days / 1 to 4 weeks / Over a month)
+Q8. How did the money move? (tick all) (In PhonePe's split flow / Paid on UPI outside the split and marked as received / Paid on UPI outside the split and not marked / Cash / Waived)
+Q9. If still open, what is the main reason? (Awkward to ask / Unsure the balance is right / Waiting for trip or month end / Small amount / Forgot / Disagreement / Waiting for someone else to go first / Other)
+Q10a. How much do you trust the balance you see? (1 to 5)
+Q10b. What do you check? (tick all) (Amounts / Who took part / The split / Nothing)
+Q11. What did you say to the group about it? (tick all) (Messaged / Said in person / Joked / Nothing)
+Q12. What would make settling happen sooner for you? (short text, no names)
+
+SECOND FORM (separate, not linked): Would you try a small tool for 20 minutes in the first week of January? Your first name or a WhatsApp number, and your free evening slots.
+Q13. In a sentence or two: what happened between that expense being added and today, and what did you say or not say to the group? (short text, no names)

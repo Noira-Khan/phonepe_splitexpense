@@ -1,0 +1,5 @@
+SURVEY MESSAGE
+Hi! I am doing a short study on how groups split and settle shared expenses (trips, flat bills, office lunches). It takes 6 minutes: [survey link]. If you would also like to try a small tool for 20 minutes in the first week of January, there is a separate sign-up: [sign-up link]. No names of your friends, no UPI IDs, no payment details are asked for, and answers are only used in my project.
+
+TEST SLOT MESSAGE
+Thank you for signing up! Are you free for 20 minutes on [day] at [time]? You will try a small tool on one recent shared expense of yours. Please do not share anyone's name, UPI ID or screenshots, just say "my friend" or "my flatmate".

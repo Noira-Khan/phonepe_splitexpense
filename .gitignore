@@ -1,0 +1,13 @@
+.env
+.env.*
+.cursor/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+responses.csv
+signups.csv
+golden_labels.json
+tagged.jsonl
+items_raw.jsonl

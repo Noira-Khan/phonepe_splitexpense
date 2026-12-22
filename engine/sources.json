@@ -1,0 +1,78 @@
+{
+  "keywords_any": [
+    "split",
+    "owe",
+    "settle",
+    "balance",
+    "expense",
+    "flatmate",
+    "roommate",
+    "room mate",
+    "share of",
+    "paid for",
+    "who paid",
+    "pay back",
+    "payback",
+    "phonepe",
+    "phone pe",
+    "split expense",
+    "split bill",
+    "mark as received",
+    "request money",
+    "group"
+  ],
+  "min_chars": 40,
+  "max_chars": 1200,
+  "reddit": {
+    "subreddits": [
+      "india",
+      "IndiaInvestments",
+      "personalfinanceindia",
+      "mumbai",
+      "bangalore",
+      "pune",
+      "delhi",
+      "indiatravel",
+      "IndianTeenagers",
+      "AskIndia"
+    ],
+    "queries": [
+      "phonepe split expense",
+      "phonepe split bill",
+      "phonepe group payment friends",
+      "split bill upi friends",
+      "friend owes me money upi",
+      "settle up friends upi",
+      "trip expenses split upi",
+      "flatmate rent split upi"
+    ],
+    "posts_per_query": 25,
+    "comments_per_post": 10
+  },
+  "youtube": {
+    "queries": [
+      "phonepe split expense",
+      "phonepe split bill friends",
+      "how to split bill phonepe",
+      "split expenses friends upi India"
+    ],
+    "videos_per_query": 5,
+    "comments_per_video": 100
+  },
+  "playstore": {
+    "apps": [
+      {
+        "app_id": "com.phonepe.app",
+        "name": "PhonePe"
+      }
+    ],
+    "reviews_per_app": 5000,
+    "country": "in",
+    "lang": "en"
+  },
+  "blogs": {
+    "urls": [
+      "https://www.phonepe.com/blog/design/phonepes-split-expenses-streamlining-group-transactions-with-ease/"
+    ]
+  }
+}
